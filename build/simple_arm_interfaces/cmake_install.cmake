@@ -51,6 +51,10 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/simple_arm_interfaces/action" TYPE FILE FILES "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/simple_arm_interfaces/simple_arm_interfaces" TYPE DIRECTORY FILES "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/" REGEX "/[^/]*\\.h$")
 endif()
 
@@ -367,7 +371,15 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/simple_arm_interfaces/action" TYPE FILE FILES "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_adapter/simple_arm_interfaces/action/MoveArm.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/simple_arm_interfaces/srv" TYPE FILE FILES "/home/shoky/ros2_ws/src/simple_arm_interfaces/srv/GripperControl.srv")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/simple_arm_interfaces/action" TYPE FILE FILES "/home/shoky/ros2_ws/src/simple_arm_interfaces/action/MoveArm.action")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

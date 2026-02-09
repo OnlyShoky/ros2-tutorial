@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from simple_arm_interfaces/action/MoveArm.action
+// generated code does not contain a copyright notice
+
+
+module simple_arm_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct MoveArm_Goal {
+      @verbatim (language="comment", text=
+        "0.0 to 1.0 (0% to 100%)")
+      float target_position;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct MoveArm_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct MoveArm_Feedback {
+      float current_position;
+    };
+  };
+};

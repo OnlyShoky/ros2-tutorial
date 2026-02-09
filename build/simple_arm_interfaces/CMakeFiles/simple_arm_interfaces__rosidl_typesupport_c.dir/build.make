@@ -76,11 +76,20 @@ rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/rosidl_typesupport_c/resource/msg__type_support.cpp.em
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/rosidl_typesupport_c/resource/srv__type_support.cpp.em
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: rosidl_adapter/simple_arm_interfaces/srv/GripperControl.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: rosidl_adapter/simple_arm_interfaces/action/MoveArm.idl
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
+rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp: /opt/ros/jazzy/share/unique_identifier_msgs/msg/UUID.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C type support dispatch for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_typesupport_c/rosidl_typesupport_c --generator-arguments-file /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_c__arguments.json --typesupports rosidl_typesupport_fastrtps_c rosidl_typesupport_introspection_c
+
+rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp: rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp
 
 CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.o: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/flags.make
 CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.o: rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp
@@ -96,25 +105,45 @@ CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp -o CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.s
 
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/flags.make
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o: rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o -MF CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o.d -o CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o -c /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp
+
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp > CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.i
+
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp -o CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.s
+
 # Object files for target simple_arm_interfaces__rosidl_typesupport_c
 simple_arm_interfaces__rosidl_typesupport_c_OBJECTS = \
-"CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.o"
+"CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.o" \
+"CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o"
 
 # External object files for target simple_arm_interfaces__rosidl_typesupport_c
 simple_arm_interfaces__rosidl_typesupport_c_EXTERNAL_OBJECTS =
 
 libsimple_arm_interfaces__rosidl_typesupport_c.so: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp.o
+libsimple_arm_interfaces__rosidl_typesupport_c.so: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp.o
 libsimple_arm_interfaces__rosidl_typesupport_c.so: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/build.make
 libsimple_arm_interfaces__rosidl_typesupport_c.so: libsimple_arm_interfaces__rosidl_generator_c.so
+libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libaction_msgs__rosidl_typesupport_c.so
+libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_typesupport_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/librosidl_typesupport_c.so
+libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libaction_msgs__rosidl_generator_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libservice_msgs__rosidl_generator_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so
+libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/libunique_identifier_msgs__rosidl_generator_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/librosidl_runtime_c.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: /opt/ros/jazzy/lib/librcutils.so
 libsimple_arm_interfaces__rosidl_typesupport_c.so: CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library libsimple_arm_interfaces__rosidl_typesupport_c.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX shared library libsimple_arm_interfaces__rosidl_typesupport_c.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -125,6 +154,7 @@ CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/cmake_clean.cmake
 .PHONY : CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/clean
 
+CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/simple_arm_interfaces/action/move_arm__type_support.cpp
 CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/depend: rosidl_typesupport_c/simple_arm_interfaces/srv/gripper_control__type_support.cpp
 	cd /home/shoky/ros2_ws/build/simple_arm_interfaces && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/shoky/ros2_ws/src/simple_arm_interfaces /home/shoky/ros2_ws/src/simple_arm_interfaces /home/shoky/ros2_ws/build/simple_arm_interfaces /home/shoky/ros2_ws/build/simple_arm_interfaces /home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/simple_arm_interfaces__rosidl_typesupport_c.dir/depend

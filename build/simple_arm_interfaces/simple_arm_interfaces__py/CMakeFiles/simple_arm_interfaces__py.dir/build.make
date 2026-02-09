@@ -70,8 +70,11 @@ include /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__p
 /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_introspection_c.c
 /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_c.c
 /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control.py
+/home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/_move_arm.py
 /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/__init__.py
+/home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/__init__.py
 /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c
+/home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py/CMakeFiles/simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c
 
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_py/__init__.py
@@ -87,9 +90,15 @@ rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typ
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/rosidl_generator_py/resource/_srv_pkg_typesupport_entry_point.c.em
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/rosidl_generator_py/resource/_srv.py.em
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/simple_arm_interfaces/srv/GripperControl.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/simple_arm_interfaces/action/MoveArm.idl
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
+rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/share/unique_identifier_msgs/msg/UUID.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
 	cd /home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py && /usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
@@ -102,15 +111,27 @@ rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typ
 rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control.py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control.py
 
+rosidl_generator_py/simple_arm_interfaces/action/_move_arm.py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/action/_move_arm.py
+
 rosidl_generator_py/simple_arm_interfaces/srv/__init__.py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/srv/__init__.py
+
+rosidl_generator_py/simple_arm_interfaces/action/__init__.py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/action/__init__.py
 
 rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c
 
+rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c
+
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_c.c
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/_simple_arm_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/__init__.py
+simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/_move_arm.py
+simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/__init__.py
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control.py
 simple_arm_interfaces__py: rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c

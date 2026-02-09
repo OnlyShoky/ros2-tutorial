@@ -71,6 +71,11 @@ CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interface
 CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__struct.hpp
 CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__traits.hpp
 CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__type_support.hpp
+CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/move_arm.hpp
+CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__builder.hpp
+CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__struct.hpp
+CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__traits.hpp
+CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__type_support.hpp
 CMakeFiles/simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
 
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/lib/rosidl_generator_cpp/rosidl_generator_cpp
@@ -93,9 +98,15 @@ rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jaz
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__traits.hpp.em
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/rosidl_generator_cpp/resource/srv__type_support.hpp.em
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: rosidl_adapter/simple_arm_interfaces/srv/GripperControl.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: rosidl_adapter/simple_arm_interfaces/action/MoveArm.idl
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/builtin_interfaces/msg/Time.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
+rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp: /opt/ros/jazzy/share/unique_identifier_msgs/msg/UUID.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_cpp__arguments.json
 
@@ -111,10 +122,30 @@ rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__traits.hp
 rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__type_support.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__type_support.hpp
 
+rosidl_generator_cpp/simple_arm_interfaces/action/move_arm.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/action/move_arm.hpp
+
+rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__builder.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__builder.hpp
+
+rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__struct.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__struct.hpp
+
+rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__traits.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__traits.hpp
+
+rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__type_support.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__type_support.hpp
+
 rosidl_generator_cpp/simple_arm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp: rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/simple_arm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
 
 simple_arm_interfaces__cpp: CMakeFiles/simple_arm_interfaces__cpp
+simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__builder.hpp
+simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__struct.hpp
+simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__traits.hpp
+simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/detail/move_arm__type_support.hpp
+simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/action/move_arm.hpp
 simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
 simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__builder.hpp
 simple_arm_interfaces__cpp: rosidl_generator_cpp/simple_arm_interfaces/srv/detail/gripper_control__struct.hpp

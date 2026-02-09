@@ -67,14 +67,20 @@ include CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description.dir/
 include CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description.dir/progress.make
 
 CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description: rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json
+CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description: rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json
 
 rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json: /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description
 rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py
 rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json: rosidl_adapter/simple_arm_interfaces/srv/GripperControl.idl
+rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json: rosidl_adapter/simple_arm_interfaces/action/MoveArm.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/shoky/ros2_ws/build/simple_arm_interfaces/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating type hashes for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description --generator-arguments-file /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_type_description__arguments.json
 
+rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json: rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json
+
 simple_arm_interfaces__rosidl_generator_type_description: CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description
+simple_arm_interfaces__rosidl_generator_type_description: rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json
 simple_arm_interfaces__rosidl_generator_type_description: rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json
 simple_arm_interfaces__rosidl_generator_type_description: CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description.dir/build.make
 .PHONY : simple_arm_interfaces__rosidl_generator_type_description

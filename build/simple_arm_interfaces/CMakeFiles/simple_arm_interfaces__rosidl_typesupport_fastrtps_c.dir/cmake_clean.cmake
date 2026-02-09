@@ -1,8 +1,12 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_arm_interfaces/action/detail/move_arm__type_support_c.cpp.o"
+  "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_arm_interfaces/action/detail/move_arm__type_support_c.cpp.o.d"
   "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_arm_interfaces/srv/detail/gripper_control__type_support_c.cpp.o"
   "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/simple_arm_interfaces/srv/detail/gripper_control__type_support_c.cpp.o.d"
   "libsimple_arm_interfaces__rosidl_typesupport_fastrtps_c.pdb"
   "libsimple_arm_interfaces__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/simple_arm_interfaces/action/detail/move_arm__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/simple_arm_interfaces/action/detail/move_arm__type_support_c.cpp"
   "rosidl_typesupport_fastrtps_c/simple_arm_interfaces/srv/detail/gripper_control__rosidl_typesupport_fastrtps_c.h"
   "rosidl_typesupport_fastrtps_c/simple_arm_interfaces/srv/detail/gripper_control__type_support_c.cpp"
 )

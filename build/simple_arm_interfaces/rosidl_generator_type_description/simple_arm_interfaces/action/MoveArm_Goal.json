@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "simple_arm_interfaces/action/MoveArm_Goal",
+      "fields": [
+        {
+          "name": "target_position",
+          "type": {
+            "type_id": 10,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "simple_arm_interfaces/action/MoveArm_Goal",
+      "hash_string": "RIHS01_2c4157c5eada926d474124a2f211dcd03fe7a5355c0da9f767a8415cd73a84cd"
+    }
+  ]
+}

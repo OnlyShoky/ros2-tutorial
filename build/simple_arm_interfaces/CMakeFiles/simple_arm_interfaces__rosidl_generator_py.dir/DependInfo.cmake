@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c" "CMakeFiles/simple_arm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c.o" "gcc" "CMakeFiles/simple_arm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/simple_arm_interfaces/action/_move_arm_s.c.o.d"
   "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c" "CMakeFiles/simple_arm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c.o" "gcc" "CMakeFiles/simple_arm_interfaces__rosidl_generator_py.dir/rosidl_generator_py/simple_arm_interfaces/srv/_gripper_control_s.c.o.d"
   )
 

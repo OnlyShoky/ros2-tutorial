@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/simple_arm_interfaces__rosidl_generator_type_description"
+  "rosidl_generator_type_description/simple_arm_interfaces/action/MoveArm.json"
   "rosidl_generator_type_description/simple_arm_interfaces/srv/GripperControl.json"
 )
 

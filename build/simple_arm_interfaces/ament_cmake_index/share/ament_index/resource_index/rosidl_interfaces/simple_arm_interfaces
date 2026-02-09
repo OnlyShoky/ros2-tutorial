@@ -1,2 +1,4 @@
+action/MoveArm.action
+action/MoveArm.idl
 srv/GripperControl.idl
 srv/GripperControl.srv

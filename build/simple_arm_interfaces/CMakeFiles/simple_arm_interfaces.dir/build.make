@@ -67,7 +67,12 @@ include CMakeFiles/simple_arm_interfaces.dir/compiler_depend.make
 include CMakeFiles/simple_arm_interfaces.dir/progress.make
 
 CMakeFiles/simple_arm_interfaces: /home/shoky/ros2_ws/src/simple_arm_interfaces/srv/GripperControl.srv
+CMakeFiles/simple_arm_interfaces: /home/shoky/ros2_ws/src/simple_arm_interfaces/action/MoveArm.action
 CMakeFiles/simple_arm_interfaces: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
+CMakeFiles/simple_arm_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
+CMakeFiles/simple_arm_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl
+CMakeFiles/simple_arm_interfaces: /opt/ros/jazzy/share/action_msgs/msg/GoalStatusArray.idl
+CMakeFiles/simple_arm_interfaces: /opt/ros/jazzy/share/action_msgs/srv/CancelGoal.idl
 
 simple_arm_interfaces: CMakeFiles/simple_arm_interfaces
 simple_arm_interfaces: CMakeFiles/simple_arm_interfaces.dir/build.make

@@ -26,6 +26,8 @@ setup(
         'console_scripts': [
             'gripper_server = simple_arm_control.gripper_server:main',
             'gripper_client = simple_arm_control.gripper_client:main',
+            'arm_action_server = simple_arm_control.arm_action_server:main',
+            'arm_action_client = simple_arm_control.arm_action_client:main',
         ],
     },
 )

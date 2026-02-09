@@ -1,8 +1,12 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_arm_interfaces/action/detail/move_arm__type_support.c.o"
+  "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_arm_interfaces/action/detail/move_arm__type_support.c.o.d"
   "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_arm_interfaces/srv/detail/gripper_control__type_support.c.o"
   "CMakeFiles/simple_arm_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/simple_arm_interfaces/srv/detail/gripper_control__type_support.c.o.d"
   "libsimple_arm_interfaces__rosidl_typesupport_introspection_c.pdb"
   "libsimple_arm_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/simple_arm_interfaces/action/detail/move_arm__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/simple_arm_interfaces/action/detail/move_arm__type_support.c"
   "rosidl_typesupport_introspection_c/simple_arm_interfaces/srv/detail/gripper_control__rosidl_typesupport_introspection_c.h"
   "rosidl_typesupport_introspection_c/simple_arm_interfaces/srv/detail/gripper_control__type_support.c"
 )

@@ -234,4 +234,8 @@ CMakeFiles/simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_gen
  /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/srv/detail/gripper_control__struct.h \
  /opt/ros/jazzy/include/service_msgs/service_msgs/msg/detail/service_event_info__struct.h \
  /opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.h \
- /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/srv/detail/gripper_control__functions.h
+ /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/srv/detail/gripper_control__functions.h \
+ /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/action/detail/move_arm__type_support.h \
+ /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/action/detail/move_arm__struct.h \
+ /opt/ros/jazzy/include/unique_identifier_msgs/unique_identifier_msgs/msg/detail/uuid__struct.h \
+ /home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/action/detail/move_arm__functions.h
