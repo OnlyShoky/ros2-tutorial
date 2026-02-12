@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-My First ROS2 Publisher!
-Publishes a counter message every second.
+Simple Publisher Node for ROS2
+Publishes messages at a configurable rate with a customizable prefix.
 """
 
 import rclpy
@@ -10,55 +10,68 @@ from std_msgs.msg import String
 
 
 class SimplePublisher(Node):
-    """A simple publisher node."""
-    
+    """A simple publisher node that uses launch parameters."""
+
     def __init__(self):
-        # Initialize the node with a name
+        # Initialize node
         super().__init__('simple_publisher')
-        
-        # Create a publisher
-        # - Topic name: /my_topic
-        # - Message type: String
-        # - Queue size: 10
+
+        # -------------------------------
+        # Declare parameters (with defaults)
+        # -------------------------------
+        self.declare_parameter('publish_rate', 1.0)           # Default: 1 Hz
+        self.declare_parameter('message_prefix', 'Hello ROS2!')  # Default message prefix
+
+        # -------------------------------
+        # Retrieve parameter values
+        # -------------------------------
+        publish_rate = self.get_parameter('publish_rate').get_parameter_value().double_value
+        message_prefix = self.get_parameter('message_prefix').get_parameter_value().string_value
+
+        # -------------------------------
+        # Debug logging
+        # -------------------------------
+        self.get_logger().info(f'Using publish_rate: {publish_rate} Hz')
+        self.get_logger().info(f'Using message_prefix: "{message_prefix}"')
+
+        # -------------------------------
+        # Create publisher
+        # -------------------------------
         self.publisher = self.create_publisher(String, '/my_topic', 10)
-        
-        # Create a timer (calls callback every 1 second)
-        self.timer = self.create_timer(1.0, self.timer_callback)
-        
-        # Counter for our messages
+
+        # -------------------------------
+        # Timer to publish messages at the specified rate
+        # -------------------------------
+        self.timer = self.create_timer(1.0 / publish_rate, self.timer_callback)
+
+        # Counter for messages
         self.counter = 0
-        
+        self.message_prefix = message_prefix
+
         self.get_logger().info('Simple Publisher has started!')
 
     def timer_callback(self):
-        """Called every second by the timer."""
-        # Create a message
+        """Publish message with counter and prefix."""
         msg = String()
-        msg.data = f'Hello ROS2! Count: {self.counter}'
-        
-        # Publish the message
+        msg.data = f'{self.message_prefix} Count: {self.counter}'
+
+        # Publish and log
         self.publisher.publish(msg)
-        
-        # Log what we published
         self.get_logger().info(f'Published: "{msg.data}"')
-        
+
         self.counter += 1
 
 
 def main(args=None):
-    # Initialize ROS2
+    """Entry point for the ROS2 node."""
     rclpy.init(args=args)
-    
-    # Create our node
     node = SimplePublisher()
-    
+
     try:
-        # Keep the node running
         rclpy.spin(node)
     except KeyboardInterrupt:
         pass
     finally:
-        # Clean up
         node.destroy_node()
         rclpy.shutdown()
 

@@ -8,6 +8,7 @@ setup.py
 ../../build/my_first_pkg/my_first_pkg.egg-info/requires.txt
 ../../build/my_first_pkg/my_first_pkg.egg-info/top_level.txt
 ../../build/my_first_pkg/my_first_pkg.egg-info/zip-safe
+launch/demo.launch.py
 my_first_pkg/__init__.py
 my_first_pkg/simple_publisher.py
 my_first_pkg/simple_subscriber.py
