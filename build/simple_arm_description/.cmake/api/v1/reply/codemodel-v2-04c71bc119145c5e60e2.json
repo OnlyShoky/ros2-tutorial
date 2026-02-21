@@ -7,10 +7,10 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-f6fb3946220127984142.json",
+					"jsonFile" : "directory-.-RelWithDebInfo-f324a566c82d07caa4aa.json",
 					"minimumCMakeVersion" : 
 					{
-						"string" : "3.15"
+						"string" : "3.20"
 					},
 					"projectIndex" : 0,
 					"source" : ".",
@@ -21,7 +21,7 @@
 					]
 				}
 			],
-			"name" : "",
+			"name" : "RelWithDebInfo",
 			"projects" : 
 			[
 				{
@@ -42,14 +42,14 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "simple_arm_description_uninstall::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-simple_arm_description_uninstall-17575f25c62551085a21.json",
+					"jsonFile" : "target-simple_arm_description_uninstall-RelWithDebInfo-17575f25c62551085a21.json",
 					"name" : "simple_arm_description_uninstall",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 0,
 					"id" : "uninstall::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-uninstall-e8789c905a66ef44a9c9.json",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-e8789c905a66ef44a9c9.json",
 					"name" : "uninstall",
 					"projectIndex" : 0
 				}

@@ -1,0 +1,38 @@
+[0.013s] Invoking command in '/home/shoky/ros2_ws/build/simple_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake /home/shoky/ros2_ws/src/simple_arm_description -DCMAKE_BUILD_TYPE=RelWithDebInfo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shoky/ros2_ws/install/simple_arm_description
+[0.071s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.229s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.259s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.454s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.465s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.482s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.498s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.569s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.581s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.779s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.842s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.857s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.929s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.929s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.930s] -- Added test 'lint_cmake' to check CMake code style
+[0.931s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.932s] -- Added test 'xmllint' to check XML markup files
+[0.934s] -- Configuring done (0.9s)
+[0.942s] -- Generating done (0.0s)
+[0.943s] -- Build files have been written to: /home/shoky/ros2_ws/build/simple_arm_description
+[0.949s] Invoked command in '/home/shoky/ros2_ws/build/simple_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake /home/shoky/ros2_ws/src/simple_arm_description -DCMAKE_BUILD_TYPE=RelWithDebInfo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shoky/ros2_ws/install/simple_arm_description
+[0.951s] Invoking command in '/home/shoky/ros2_ws/build/simple_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake --build /home/shoky/ros2_ws/build/simple_arm_description -- -j8 -l8
+[0.974s] Invoked command in '/home/shoky/ros2_ws/build/simple_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake --build /home/shoky/ros2_ws/build/simple_arm_description -- -j8 -l8
+[0.979s] Invoking command in '/home/shoky/ros2_ws/build/simple_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake --install /home/shoky/ros2_ws/build/simple_arm_description
+[0.983s] -- Install configuration: "RelWithDebInfo"
+[0.983s] -- Execute custom install script
+[0.983s] -- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm.urdf
+[0.988s] -- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/launch/display.launch.py
+[0.992s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:100 (message):
+[0.992s]   ament_cmake_symlink_install_directory() can't find
+[0.992s]   '/home/shoky/ros2_ws/src/simple_arm_description/config'
+[0.992s] Call Stack (most recent call first):
+[0.992s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:314 (ament_cmake_symlink_install_directory)
+[0.992s]   cmake_install.cmake:46 (include)
+[0.992s] 
+[0.992s] [0m
+[0.993s] Invoked command in '/home/shoky/ros2_ws/build/simple_arm_description' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/shoky/ros2_ws/install/simple_arm_control:/home/shoky/ros2_ws/install/my_first_pkg:/opt/ros/jazzy /usr/bin/cmake --install /home/shoky/ros2_ws/build/simple_arm_description
