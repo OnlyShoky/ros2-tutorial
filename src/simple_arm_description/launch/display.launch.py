@@ -9,40 +9,29 @@ from ament_index_python.packages import get_package_share_directory
 
 def generate_launch_description():
     
-    # Get package path
     pkg_path = get_package_share_directory('simple_arm_description')
-    urdf_file = os.path.join(pkg_path, 'urdf', 'simple_arm.urdf')
+    xacro_file = os.path.join(pkg_path, 'urdf', 'simple_arm.urdf.xacro')
     
-    # Read URDF file
-    with open(urdf_file, 'r') as file:
-        robot_description = file.read()
+    # Process Xacro file
+    robot_description = Command(['xacro ', xacro_file])
     
-    # Robot State Publisher
     robot_state_publisher = Node(
         package='robot_state_publisher',
         executable='robot_state_publisher',
-        name='robot_state_publisher',
-        output='screen',
         parameters=[{
             'robot_description': robot_description,
             'use_sim_time': False
         }]
     )
     
-    # Joint State Publisher GUI (for testing)
     joint_state_publisher_gui = Node(
         package='joint_state_publisher_gui',
-        executable='joint_state_publisher_gui',
-        name='joint_state_publisher_gui',
-        output='screen'
+        executable='joint_state_publisher_gui'
     )
     
-    # RViz2
     rviz = Node(
         package='rviz2',
-        executable='rviz2',
-        name='rviz2',
-        output='screen'
+        executable='rviz2'
     )
     
     return LaunchDescription([

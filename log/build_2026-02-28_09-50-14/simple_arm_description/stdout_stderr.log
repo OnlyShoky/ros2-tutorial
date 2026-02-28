@@ -1,0 +1,54 @@
+-- Install configuration: "RelWithDebInfo"
+-- Execute custom install script
+[33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:62 (file):
+  Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow
+  symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:314 (ament_cmake_symlink_install_directory)
+  cmake_install.cmake:46 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/build/.built_by
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/build/COLCON_IGNORE
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/.colcon_install_layout
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/COLCON_IGNORE
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/_local_setup_util_ps1.py
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/_local_setup_util_sh.py
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/local_setup.bash
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/local_setup.ps1
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/local_setup.sh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/local_setup.zsh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/setup.bash
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/setup.ps1
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/setup.sh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/install/setup.zsh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/COLCON_IGNORE
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/build_2026-02-28_09-47-25/events.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/build_2026-02-28_09-47-25/logger_all.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/latest/events.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/latest/logger_all.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/latest_build/events.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/log/latest_build/logger_all.log
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/macros/arm_components.xacro
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/macros/inertia.xacro
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/materials.xacro
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/properties.xacro
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm.urdf
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm.urdf.xacro
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/launch/display.launch.py
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/ament_index/resource_index/package_run_dependencies/simple_arm_description
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/ament_index/resource_index/parent_prefix_path/simple_arm_description
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/environment/path.sh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/environment/path.dsv
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/local_setup.bash
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/local_setup.sh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/local_setup.zsh
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/local_setup.dsv
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/package.dsv
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/ament_index/resource_index/packages/simple_arm_description
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/cmake/simple_arm_descriptionConfig.cmake
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/cmake/simple_arm_descriptionConfig-version.cmake
+-- Symlinking: /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/package.xml

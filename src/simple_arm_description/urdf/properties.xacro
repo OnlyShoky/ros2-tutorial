@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  
+  <!-- Base Properties -->
+  <xacro:property name="base_radius" value="0.1"/>
+  <xacro:property name="base_height" value="0.1"/>
+  <xacro:property name="base_mass" value="2.0"/>
+  
+  <!-- Shoulder Properties -->
+  <xacro:property name="shoulder_length" value="0.3"/>
+  <xacro:property name="shoulder_radius" value="0.05"/>
+  <xacro:property name="shoulder_mass" value="0.5"/>
+  
+  <!-- Elbow Properties -->
+  <xacro:property name="elbow_length" value="0.25"/>
+  <xacro:property name="elbow_radius" value="0.04"/>
+  <xacro:property name="elbow_mass" value="0.4"/>
+  
+  <!-- Wrist Properties -->
+  <xacro:property name="wrist_length" value="0.1"/>
+  <xacro:property name="wrist_radius" value="0.03"/>
+  <xacro:property name="wrist_mass" value="0.2"/>
+  
+  <!-- Joint Limits -->
+  <xacro:property name="shoulder_limit" value="${pi/2}"/>
+  <xacro:property name="elbow_limit" value="${2*pi/3}"/>
+  <xacro:property name="wrist_limit" value="${pi}"/>
+
+</robot>

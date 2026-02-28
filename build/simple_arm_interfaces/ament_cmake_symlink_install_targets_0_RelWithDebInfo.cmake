@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_py/simple_arm_interfaces/simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.12/site-packages/simple_arm_interfaces")

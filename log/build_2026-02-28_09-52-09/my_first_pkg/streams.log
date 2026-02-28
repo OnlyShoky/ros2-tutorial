@@ -1,0 +1,24 @@
+[0.806s] Invoking command in '/home/shoky/ros2_ws/build/my_first_pkg': PYTHONPATH=/home/shoky/ros2_ws/build/my_first_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shoky/ros2_ws/install/my_first_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/shoky/ros2_ws/build/my_first_pkg/build --no-deps symlink_data
+[0.952s] running develop
+[1.028s] running egg_info
+[1.035s] writing my_first_pkg.egg-info/PKG-INFO
+[1.035s] writing dependency_links to my_first_pkg.egg-info/dependency_links.txt
+[1.036s] writing entry points to my_first_pkg.egg-info/entry_points.txt
+[1.036s] writing requirements to my_first_pkg.egg-info/requires.txt
+[1.036s] writing top-level names to my_first_pkg.egg-info/top_level.txt
+[1.051s] reading manifest file 'my_first_pkg.egg-info/SOURCES.txt'
+[1.052s] writing manifest file 'my_first_pkg.egg-info/SOURCES.txt'
+[1.060s] running build_ext
+[1.061s] Creating /home/shoky/ros2_ws/install/my_first_pkg/lib/python3.12/site-packages/my-first-pkg.egg-link (link to .)
+[1.061s] Installing simple_publisher script to /home/shoky/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+[1.061s] Installing simple_subscriber script to /home/shoky/ros2_ws/install/my_first_pkg/lib/my_first_pkg
+[1.061s] 
+[1.061s] Installed /home/shoky/ros2_ws/build/my_first_pkg
+[1.061s] running symlink_data
+[1.061s] creating /home/shoky/ros2_ws/install/my_first_pkg/share/ament_index
+[1.061s] creating /home/shoky/ros2_ws/install/my_first_pkg/share/ament_index/resource_index
+[1.062s] creating /home/shoky/ros2_ws/install/my_first_pkg/share/ament_index/resource_index/packages
+[1.062s] symbolically linking /home/shoky/ros2_ws/build/my_first_pkg/resource/my_first_pkg -> /home/shoky/ros2_ws/install/my_first_pkg/share/ament_index/resource_index/packages
+[1.062s] symbolically linking /home/shoky/ros2_ws/build/my_first_pkg/package.xml -> /home/shoky/ros2_ws/install/my_first_pkg/share/my_first_pkg
+[1.062s] creating /home/shoky/ros2_ws/install/my_first_pkg/share/my_first_pkg/launch
+[1.062s] symbolically linking /home/shoky/ros2_ws/build/my_first_pkg/launch/demo.launch.py -> /home/shoky/ros2_ws/install/my_first_pkg/share/my_first_pkg/launch

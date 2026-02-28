@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Macro: Cylinder Inertia -->
+  <xacro:macro name="cylinder_inertia" params="mass radius length">
+    <inertial>
+      <origin xyz="0 0 ${length/2}" rpy="0 0 0"/>
+      <mass value="${mass}"/>
+      <inertia 
+        ixx="${(1/12) * mass * (3 * radius**2 + length**2)}"
+        ixy="0"
+        ixz="0"
+        iyy="${(1/12) * mass * (3 * radius**2 + length**2)}"
+        iyz="0"
+        izz="${(1/2) * mass * radius**2}"/>
+    </inertial>
+  </xacro:macro>
+
+  <!-- Macro: Box Inertia -->
+  <xacro:macro name="box_inertia" params="mass x y z">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="${mass}"/>
+      <inertia 
+        ixx="${(1/12) * mass * (y**2 + z**2)}"
+        ixy="0"
+        ixz="0"
+        iyy="${(1/12) * mass * (x**2 + z**2)}"
+        iyz="0"
+        izz="${(1/12) * mass * (x**2 + y**2)}"/>
+    </inertial>
+  </xacro:macro>
+
+</robot>

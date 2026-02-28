@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/src/simple_arm_description/urdf/install/setup.sh

@@ -1,0 +1,92 @@
+<?xml version="1.0"?>
+<robot name="simple_arm" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Include all components -->
+  <xacro:include filename="$(find simple_arm_description)/urdf/materials.xacro"/>
+  <xacro:include filename="$(find simple_arm_description)/urdf/properties.xacro"/>
+  <xacro:include filename="$(find simple_arm_description)/urdf/macros/arm_components.xacro"/>
+
+  <!-- World Link -->
+  <link name="world"/>
+
+  <!-- Base -->
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 ${base_height/2}"/>
+      <geometry>
+        <cylinder radius="${base_radius}" length="${base_height}"/>
+      </geometry>
+      <material name="gray"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${base_height/2}"/>
+      <geometry>
+        <cylinder radius="${base_radius}" length="${base_height}"/>
+      </geometry>
+    </collision>
+    <xacro:cylinder_inertia mass="${base_mass}" radius="${base_radius}" length="${base_height}"/>
+  </link>
+
+  <joint name="world_to_base" type="fixed">
+    <parent link="world"/>
+    <child link="base_link"/>
+  </joint>
+
+  <!-- Arm Links (using macros!) -->
+  <xacro:arm_link name="shoulder" 
+                  length="${shoulder_length}" 
+                  radius="${shoulder_radius}" 
+                  mass="${shoulder_mass}" 
+                  color="orange"/>
+
+  <xacro:arm_link name="elbow" 
+                  length="${elbow_length}" 
+                  radius="${elbow_radius}" 
+                  mass="${elbow_mass}" 
+                  color="blue"/>
+
+  <xacro:arm_link name="wrist" 
+                  length="${wrist_length}" 
+                  radius="${wrist_radius}" 
+                  mass="${wrist_mass}" 
+                  color="white"/>
+
+  <!-- Joints (using macros!) -->
+  <xacro:arm_joint name="shoulder" 
+                   parent="base" 
+                   child="shoulder" 
+                   xyz="0 0 ${base_height}" 
+                   axis="0 1 0" 
+                   limit="${shoulder_limit}"/>
+
+  <xacro:arm_joint name="elbow" 
+                   parent="shoulder" 
+                   child="elbow" 
+                   xyz="0 0 ${shoulder_length}" 
+                   axis="0 1 0" 
+                   limit="${elbow_limit}"/>
+
+  <xacro:arm_joint name="wrist" 
+                   parent="elbow" 
+                   child="wrist" 
+                   xyz="0 0 ${elbow_length}" 
+                   axis="0 0 1" 
+                   limit="${wrist_limit}"/>
+
+  <!-- End Effector -->
+  <link name="end_effector_link">
+    <visual>
+      <geometry>
+        <box size="0.04 0.06 0.03"/>
+      </geometry>
+      <material name="gray"/>
+    </visual>
+  </link>
+
+  <joint name="end_effector_joint" type="fixed">
+    <parent link="wrist_link"/>
+    <child link="end_effector_link"/>
+    <origin xyz="0 0 ${wrist_length}"/>
+  </joint>
+
+</robot>

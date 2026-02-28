@@ -220,8 +220,6 @@ Let's refactor our robot arm using Xacro.
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
-  <!-- Mathematical Constants -->
-  <xacro:property name="pi" value="3.14159265359"/>
   
   <!-- Base Properties -->
   <xacro:property name="base_radius" value="0.1"/>
@@ -490,6 +488,10 @@ def generate_launch_description():
 ### Convert Xacro to URDF
 
 ```bash
+# Remember to build
+cd ~/ros2_ws/
+colcon build
+
 # Generate URDF output
 ros2 run xacro xacro ~/ros2_ws/src/simple_arm_description/urdf/simple_arm.urdf.xacro
 

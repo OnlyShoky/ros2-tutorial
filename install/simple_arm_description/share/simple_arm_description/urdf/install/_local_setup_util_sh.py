@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/src/simple_arm_description/urdf/install/_local_setup_util_sh.py

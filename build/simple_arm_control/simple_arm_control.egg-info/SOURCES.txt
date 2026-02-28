@@ -14,6 +14,10 @@ simple_arm_control/arm_action_client.py
 simple_arm_control/arm_action_server.py
 simple_arm_control/gripper_client.py
 simple_arm_control/gripper_server.py
-test/test_copyright.py
-test/test_flake8.py
-test/test_pep257.py
+simple_arm_control.egg-info/PKG-INFO
+simple_arm_control.egg-info/SOURCES.txt
+simple_arm_control.egg-info/dependency_links.txt
+simple_arm_control.egg-info/entry_points.txt
+simple_arm_control.egg-info/requires.txt
+simple_arm_control.egg-info/top_level.txt
+simple_arm_control.egg-info/zip-safe
