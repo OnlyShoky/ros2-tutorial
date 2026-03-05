@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<robot name="simple_arm" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Include base robot description -->
+  <xacro:include filename="$(find simple_arm_description)/urdf/simple_arm.urdf.xacro"/>
+
+  <!-- ========================================== -->
+  <!-- GAZEBO MATERIALS                           -->
+  <!-- ========================================== -->
+  
+  <gazebo reference="base_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <gazebo reference="shoulder_link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="elbow_link">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+
+  <gazebo reference="wrist_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+
+  <gazebo reference="end_effector_link">
+    <material>Gazebo/Gray</material>
+  </gazebo>
+
+  <!-- ========================================== -->
+  <!-- GAZEBO ROS2 CONTROL PLUGIN                -->
+  <!-- ========================================== -->
+  
+  <gazebo>
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control">
+      <parameters>$(find simple_arm_description)/config/arm_controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

@@ -310,8 +310,8 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install(DIRECTORY "urdf" "launch" "rviz" "DESTINATION" "share/simple_arm_description")
-ament_cmake_symlink_install_directory("/home/shoky/ros2_ws/src/simple_arm_description" DIRECTORY "urdf" "launch" "rviz" "DESTINATION" "share/simple_arm_description")
+# install(DIRECTORY "urdf" "launch" "rviz" "config" "worlds" "DESTINATION" "share/simple_arm_description")
+ament_cmake_symlink_install_directory("/home/shoky/ros2_ws/src/simple_arm_description" DIRECTORY "urdf" "launch" "rviz" "config" "worlds" "DESTINATION" "share/simple_arm_description")
 
 # install(FILES "/home/shoky/ros2_ws/build/simple_arm_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/simple_arm_description" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/shoky/ros2_ws/src/simple_arm_description" FILES "/home/shoky/ros2_ws/build/simple_arm_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/simple_arm_description" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

@@ -24,9 +24,10 @@ endif()
 
 # Install directories
 install(
-  DIRECTORY urdf launch rviz
+  DIRECTORY urdf launch rviz config worlds
   DESTINATION share/${PROJECT_NAME}
 )
+
 
 
 ament_package()
