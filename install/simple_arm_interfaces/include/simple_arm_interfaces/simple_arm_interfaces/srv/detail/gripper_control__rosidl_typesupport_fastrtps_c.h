@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_typesupport_fastrtps_c/simple_arm_interfaces/srv/detail/gripper_control__rosidl_typesupport_fastrtps_c.h

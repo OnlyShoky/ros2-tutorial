@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ros2_control Hardware Interface -->
+  <ros2_control name="GazeboSimSystem" type="system">
+    
+    <hardware>
+      <!-- Plugin for Gazebo integration -->
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+    
+    <!-- Shoulder Joint -->
+    <joint name="shoulder_joint">
+      <command_interface name="position">
+        <param name="min">-1.57</param>
+        <param name="max">1.57</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    
+    <!-- Elbow Joint -->
+    <joint name="elbow_joint">
+      <command_interface name="position">
+        <param name="min">-2.09</param>
+        <param name="max">2.09</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    
+    <!-- Wrist Joint -->
+    <joint name="wrist_joint">
+      <command_interface name="position">
+        <param name="min">-3.14</param>
+        <param name="max">3.14</param>
+      </command_interface>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+      <state_interface name="effort"/>
+    </joint>
+    
+  </ros2_control>
+
+  <!-- Gazebo Plugin for ros2_control -->
+  <gazebo>
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control">
+      <parameters>$(find simple_arm_description)/config/arm_controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

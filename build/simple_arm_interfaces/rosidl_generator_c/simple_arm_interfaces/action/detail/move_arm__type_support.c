@@ -4,8 +4,8 @@
 
 #include <string.h>
 
-#include "simple_arm_interfaces/action/detail/move_arm__functions.h"
 #include "simple_arm_interfaces/action/detail/move_arm__struct.h"
+#include "simple_arm_interfaces/action/detail/move_arm__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
 #include "simple_arm_interfaces/action/detail/move_arm__type_support.h"
 

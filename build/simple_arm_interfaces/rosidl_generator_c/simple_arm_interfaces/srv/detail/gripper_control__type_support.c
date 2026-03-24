@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "simple_arm_interfaces/srv/detail/gripper_control__struct.h"
-#include "simple_arm_interfaces/srv/detail/gripper_control__type_support.h"
 #include "rosidl_typesupport_interface/macros.h"
 #include "simple_arm_interfaces/srv/detail/gripper_control__functions.h"
+#include "simple_arm_interfaces/srv/detail/gripper_control__struct.h"
+#include "simple_arm_interfaces/srv/detail/gripper_control__type_support.h"
 
 #ifdef __cplusplus
 extern "C"

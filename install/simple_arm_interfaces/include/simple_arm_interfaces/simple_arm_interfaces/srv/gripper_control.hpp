@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_cpp/simple_arm_interfaces/srv/gripper_control.hpp

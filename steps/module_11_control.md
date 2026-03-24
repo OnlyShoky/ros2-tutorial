@@ -458,6 +458,13 @@ Add to `setup.py`:
 'arm_trajectory_client = simple_arm_control.arm_trajectory_client:main',
 ```
 
+Run the controller script:
+
+
+```bash
+ros2 run simple_arm_control arm_trajectory_client
+```
+
 ---
 
 ## 8️⃣ Controller Manager Commands
@@ -486,30 +493,96 @@ ros2 control set_controller_state arm_controller active
 
 ---
 
+
 ## 🚨 Common Troubleshooting
 
 ### Controller Not Found
 
 **Problem:** `spawner` fails with "Could not find controller"
 **Solution:**
-- Verify YAML file exists at correct path
-- Check controller name matches in YAML and launch file
+
+* Verify YAML file exists at correct path
+* Check controller name matches in YAML and launch file
+
+---
 
 ### Joint State Not Publishing
 
 **Problem:** `/joint_states` is empty or not updating
 **Solution:**
-- Ensure `joint_state_broadcaster` is active
-- Verify joint names match between URDF and config
+
+* Ensure `joint_state_broadcaster` is active
+* Verify joint names match between URDF and config
+
+---
 
 ### Action Goal Rejected
 
 **Problem:** Trajectory goal is rejected
 **Solution:**
-- Check joint limits in URDF
-- Verify trajectory joint names match controller config
+
+* Check joint limits in URDF
+* Verify trajectory joint names match controller config
 
 ---
+
+### Gazebo Plugin Not Loading
+
+**Problem:** Controllers never start and you see:
+
+```bash
+waiting for service /controller_manager/list_controllers
+```
+
+**Detection in logs:**
+
+```bash
+Failed to load system plugin
+Requested plugin name: [gz_ros2_control]
+```
+
+**Solution:**
+
+* Use the correct plugin name in URDF:
+
+```xml
+<plugin filename="gz_ros2_control-system"
+        name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+```
+
+* Ensure only ONE `gz_ros2_control` plugin exists in your URDF
+
+---
+
+### Package Not Found When Running Node
+
+**Problem:**
+
+```bash
+ros2 run simple_arm_control arm_trajectory_client
+Package 'simple_arm_control' not found
+```
+
+**Detection:**
+
+* Build shows `Aborted <<< simple_arm_control`
+* Or another package failed before it
+
+**Solution:**
+
+```bash
+cd ~/ros2_ws
+rm -rf build/ install/ log/
+colcon build
+source install/setup.bash
+```
+
+**Note:**
+
+* If one package fails, others will not be available
+
+---
+
 
 ## 📁 Module File Structure
 

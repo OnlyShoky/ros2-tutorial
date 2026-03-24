@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/msg/rosidl_generator_c__visibility_control.h

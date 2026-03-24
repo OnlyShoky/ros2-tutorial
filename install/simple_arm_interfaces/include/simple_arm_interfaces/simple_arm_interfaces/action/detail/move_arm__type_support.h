@@ -1,0 +1,1 @@
+/home/shoky/ros2_ws/build/simple_arm_interfaces/rosidl_generator_c/simple_arm_interfaces/action/detail/move_arm__type_support.h
