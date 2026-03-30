@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-3f1d304e007415052dee.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "simple_arm_interfaces__py",
+					"jsonFile" : "directory-simple_arm_interfaces__py-RelWithDebInfo-f31012fad1ac25a655cd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/shoky/ros2_ws/build/simple_arm_interfaces/simple_arm_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "simple_arm_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_simple_arm_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_simple_arm_interfaces_egg-RelWithDebInfo-0003fdef53b30fc7e478.json",
+					"name" : "ament_cmake_python_build_simple_arm_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_simple_arm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_simple_arm_interfaces-RelWithDebInfo-5726ac6058bbf8679c30.json",
+					"name" : "ament_cmake_python_symlink_simple_arm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces-RelWithDebInfo-543c82e99e29c06d1b74.json",
+					"name" : "simple_arm_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__cpp-RelWithDebInfo-caa1569ec0d44a20fedd.json",
+					"name" : "simple_arm_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "simple_arm_interfaces__py::@e23320561c58fb671003",
+					"jsonFile" : "target-simple_arm_interfaces__py-RelWithDebInfo-00540cce4f6f2e698ae9.json",
+					"name" : "simple_arm_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_generator_c-RelWithDebInfo-151739040ea6162025fb.json",
+					"name" : "simple_arm_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_generator_py-RelWithDebInfo-828d622ded3cb78cbdef.json",
+					"name" : "simple_arm_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_generator_type_description-RelWithDebInfo-18e4410fbeaec26090d8.json",
+					"name" : "simple_arm_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_c-RelWithDebInfo-94a0e5ea60e679b1b4c3.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_cpp-RelWithDebInfo-8c7c1ecdaa9715b5c873.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_fastrtps_c-RelWithDebInfo-8f899817a911b52839bc.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_fastrtps_cpp-RelWithDebInfo-44c31a634fab77c28d1d.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_introspection_c-RelWithDebInfo-2c42a4e1cff9b35a8c25.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces__rosidl_typesupport_introspection_cpp-RelWithDebInfo-6e17d9eff05a149da292.json",
+					"name" : "simple_arm_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces_s__rosidl_typesupport_c-RelWithDebInfo-8bd6d81a3529beaeaded.json",
+					"name" : "simple_arm_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c-RelWithDebInfo-32cd75418084dbaa9551.json",
+					"name" : "simple_arm_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces_s__rosidl_typesupport_introspection_c-RelWithDebInfo-38f8fa1904efd7db6ac5.json",
+					"name" : "simple_arm_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_arm_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_arm_interfaces_uninstall-RelWithDebInfo-e9b469c7d8ce98994ae3.json",
+					"name" : "simple_arm_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-9382924920146b552db9.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/shoky/ros2_ws/build/simple_arm_interfaces",
+		"source" : "/home/shoky/ros2_ws/src/simple_arm_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

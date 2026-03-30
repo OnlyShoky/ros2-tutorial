@@ -6,6 +6,7 @@ simple_arm_control/__init__.py
 simple_arm_control/arm_action_client.py
 simple_arm_control/arm_action_server.py
 simple_arm_control/arm_trajectory_client.py
+simple_arm_control/camera_subscriber.py
 simple_arm_control/gripper_client.py
 simple_arm_control/gripper_server.py
 simple_arm_control.egg-info/PKG-INFO

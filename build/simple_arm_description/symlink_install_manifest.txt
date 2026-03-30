@@ -24,6 +24,7 @@
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/materials.xacro
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/properties.xacro
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/ros2_control.xacro
+/home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/sensors.xacro
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm.urdf
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm.urdf.xacro
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm_gazebo.urdf.xacro

@@ -3,6 +3,8 @@
 
   <!-- Include base robot description -->
   <xacro:include filename="$(find simple_arm_description)/urdf/simple_arm.urdf.xacro"/>
+  <xacro:include filename="$(find simple_arm_description)/urdf/ros2_control.xacro"/>
+  <xacro:include filename="$(find simple_arm_description)/urdf/sensors.xacro"/>
 
   <!-- ========================================== -->
   <!-- GAZEBO MATERIALS                           -->
@@ -32,7 +34,6 @@
   <!-- GAZEBO ROS2 CONTROL PLUGIN                -->
   <!-- ========================================== -->
 
-  <xacro:include filename="$(find simple_arm_description)/urdf/ros2_control.xacro"/>
 
   
   <gazebo>

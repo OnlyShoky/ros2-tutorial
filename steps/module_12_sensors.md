@@ -25,6 +25,26 @@ A camera in ROS 2 publishes:
 
 ---
 
+## ⚠️ Gazebo Classic vs Gazebo Sim — Read This First
+
+> **This tutorial was originally written for Gazebo Classic.** If you are using **Gazebo Sim (Ignition/Harmonic)** — which is the default with ROS 2 Jazzy and Iron — the plugin-based approach shown in Section 2 **will not work**. You will see this error in your logs:
+>
+> ```
+> [Err] [SystemLoader.cc:92] Failed to load system plugin [libgazebo_ros_camera.so] : Could not find shared library.
+> ```
+>
+> Topics will appear in `ros2 topic list` but **no image data will ever be published**.
+>
+> Follow the corrected steps in **Section 2b** and **Section 3b** instead.
+
+| | Gazebo Classic | Gazebo Sim (Ignition/Harmonic) |
+|---|---|---|
+| Camera plugin | `libgazebo_ros_camera.so` | ❌ Not used — sensors publish natively |
+| World sensor plugin | Not required | ✅ `gz-sim-sensors-system` **required** |
+| Topic bridging | Via plugin remapping | Via `ros_gz_bridge` |
+
+---
+
 ## 1️⃣ Add Camera to URDF
 
 ### Create Camera Link
@@ -90,9 +110,13 @@ Add to `urdf/sensors.xacro`:
 </robot>
 ```
 
+This section is the same for both Gazebo Classic and Gazebo Sim. The difference is only in the sensor/plugin configuration below.
+
 ---
 
-## 2️⃣ Configure Gazebo Camera Plugin
+## 2️⃣ Configure Gazebo Camera Plugin (Gazebo Classic)
+
+> ⚠️ **Gazebo Sim users: skip to Section 2b.**
 
 Add to `urdf/sensors.xacro`:
 
@@ -147,6 +171,40 @@ Add to `urdf/sensors.xacro`:
 
 ---
 
+## 2️⃣b Configure Camera Sensor (Gazebo Sim / Ignition)
+
+In Gazebo Sim, sensors on spawned robot models publish natively to Gazebo topics — **no plugin is needed**. The `libgazebo_ros_camera.so` plugin does not exist in Gazebo Sim and will fail silently (topics appear but carry no data).
+
+Add to `urdf/sensors.xacro`, **replacing** any `<plugin>` block:
+
+```xml
+  <!-- Gazebo Camera Sensor (Gazebo Sim / Ignition) -->
+  <gazebo reference="camera_link">
+    <sensor name="camera" type="camera">
+      <always_on>1</always_on>
+      <update_rate>30</update_rate>
+      <visualize>true</visualize>
+      <!-- This topic name is used by the ros_gz_bridge -->
+      <topic>/camera/image_raw</topic>
+      <camera>
+        <horizontal_fov>1.047</horizontal_fov>
+        <image>
+          <width>480</width>
+          <height>320</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.1</near>
+          <far>100</far>
+        </clip>
+      </camera>
+      <!-- No <plugin> tag — Gazebo Sim publishes natively -->
+    </sensor>
+  </gazebo>
+```
+
+---
+
 ## 3️⃣ Include Sensors in Main File
 
 Update `simple_arm_gazebo.urdf.xacro`:
@@ -158,7 +216,49 @@ Update `simple_arm_gazebo.urdf.xacro`:
 
 ---
 
-## 4️⃣ Build and Launch
+## 3️⃣b Update World File (Gazebo Sim only)
+
+> ⚠️ **This step is required for Gazebo Sim.** Without it, the camera sensor on your spawned robot will register but produce no data.
+
+Gazebo Sim requires the `gz-sim-sensors-system` plugin to be loaded in the world for any sensors defined on spawned URDF models to actually render and publish. Add it to your `worlds/simple_world.sdf` alongside the other plugins:
+
+```xml
+<plugin filename="gz-sim-physics-system"      name="gz::sim::systems::Physics"/>
+<plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+<plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+
+<!-- REQUIRED for sensors on spawned robot models -->
+<plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+  <render_engine>ogre2</render_engine>
+</plugin>
+```
+
+> 💡 **Note:** If your world file also contains a static SDF camera (e.g. an overhead camera) publishing to `/camera/image_raw`, make sure it uses a **different topic name** — two Gazebo sensors on the same topic will conflict and neither will publish reliably. Rename it to e.g. `/overhead_camera/image_raw`.
+
+---
+
+## 4️⃣ Configure the ROS–Gazebo Bridge (Gazebo Sim only)
+
+In Gazebo Sim, images flow from Gazebo to ROS via `ros_gz_bridge`. Update the bridge node in your `gazebo.launch.py`. Use `[` (unidirectional GZ→ROS) rather than `@` (bidirectional) for sensor data:
+
+```python
+bridge = Node(
+    package='ros_gz_bridge',
+    executable='parameter_bridge',
+    arguments=[
+        '/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock',
+        '/camera/image_raw@sensor_msgs/msg/Image[gz.msgs.Image',
+        '/camera/camera_info@sensor_msgs/msg/CameraInfo[gz.msgs.CameraInfo',
+    ],
+    output='screen'
+)
+```
+
+> The `[` suffix means **GZ → ROS only**. Using `@gz.msgs.X` on both sides creates a bidirectional bridge, which is unnecessary for camera data and can interfere with message flow.
+
+---
+
+## 5️⃣ Build and Launch
 
 ```bash
 cd ~/ros2_ws
@@ -169,41 +269,41 @@ ros2 launch simple_arm_description gazebo.launch.py
 
 ---
 
-## 5️⃣ Verify Camera Topics
+## 6️⃣ Verify Camera Topics
 
 ```bash
 # List camera topics
 ros2 topic list | grep camera
 
 # Expected:
-# /arm/camera/camera_info
-# /arm/camera/image_raw
+# /camera/camera_info
+# /camera/image_raw
 
-# Check image publish rate
-ros2 topic hz /arm/camera/image_raw
+# Check image publish rate (~30 Hz expected)
+ros2 topic hz /camera/image_raw
 
 # View camera info
-ros2 topic echo /arm/camera/camera_info --once
+ros2 topic echo /camera/camera_info --once
 ```
 
 ---
 
-## 6️⃣ View Camera in RViz2
+## 7️⃣ View Camera in RViz2
 
 1. Open RViz2: `rviz2`
-2. Click **Add** → **By topic** → `/arm/camera/image_raw` → **Image**
+2. Click **Add** → **By topic** → `/camera/image_raw` → **Image**
 3. Or add **Camera** display for 3D overlay
 
 ### RViz2 Camera Configuration
 
 | Setting | Value |
 |---------|-------|
-| Image Topic | `/arm/camera/image_raw` |
+| Image Topic | `/camera/image_raw` |
 | Transport | raw |
 
 ---
 
-## 7️⃣ Subscribe to Camera in Python
+## 8️⃣ Subscribe to Camera in Python
 
 Create `simple_arm_control/camera_subscriber.py`:
 
@@ -230,13 +330,13 @@ class CameraSubscriber(Node):
         
         self.subscription = self.create_subscription(
             Image,
-            '/arm/camera/image_raw',
+            '/camera/image_raw',
             self.image_callback,
             10
         )
         
         self.get_logger().info('Camera Subscriber started!')
-        self.get_logger().info('Listening to /arm/camera/image_raw')
+        self.get_logger().info('Listening to /camera/image_raw')
 
     def image_callback(self, msg):
         """Process received camera image."""
@@ -291,7 +391,7 @@ In `setup.py`:
 
 ---
 
-## 8️⃣ Other Common Sensors
+## 9️⃣ Other Common Sensors
 
 ### LiDAR Sensor
 
@@ -338,6 +438,8 @@ In `setup.py`:
 </gazebo>
 ```
 
+> ⚠️ Same caveat applies: for Gazebo Sim, these plugins do not exist. Use native sensor types and bridge the topics via `ros_gz_bridge`.
+
 ---
 
 ## 🚨 Common Troubleshooting
@@ -345,9 +447,16 @@ In `setup.py`:
 ### No Image Published
 
 **Problem:** Camera topic exists but no messages
-**Solution:**
+
+**Gazebo Classic:**
 - Check Gazebo is running and not paused
-- Verify plugin is loaded: look for "camera_controller" in Gazebo logs
+- Verify plugin is loaded: look for `camera_controller` in Gazebo logs
+
+**Gazebo Sim:**
+- Confirm `gz-sim-sensors-system` is in your world SDF (Section 3b)
+- Check no other sensor is publishing to the same topic (topic collision)
+- Confirm the bridge uses `[gz.msgs.Image` not `@gz.msgs.Image` (Section 4)
+- Look for `[Err] [SystemLoader.cc]` in logs — this means a Classic plugin was loaded and must be removed
 
 ### Black Image
 
@@ -356,6 +465,12 @@ In `setup.py`:
 - Check camera is facing the scene
 - Adjust clipping planes (near/far)
 - Verify lighting in world file
+
+### Topics Exist But `ros2 topic hz` Hangs
+
+**Problem:** Bridge created the topic but data never flows
+
+This is the classic symptom of either a missing `gz-sim-sensors-system` plugin or a topic name collision between two sensors. See Section 3b.
 
 ### cv_bridge Import Error
 
@@ -375,9 +490,11 @@ After completing this module:
 ~/ros2_ws/
 └── src/
     ├── simple_arm_description/
-    │   └── urdf/
-    │       ├── sensors.xacro               # NEW
-    │       └── simple_arm_gazebo.urdf.xacro # Updated
+    │   ├── urdf/
+    │   │   ├── sensors.xacro               # NEW
+    │   │   └── simple_arm_gazebo.urdf.xacro # Updated
+    │   └── worlds/
+    │       └── simple_world.sdf            # Updated (Gazebo Sim only)
     │
     └── simple_arm_control/
         └── simple_arm_control/
@@ -391,7 +508,9 @@ After completing this module:
 In this module, you learned:
 
 - Add **camera sensors** to URDF with proper optical frame
-- Configure **Gazebo camera plugins** for image publishing
+- Configure **Gazebo camera plugins** for Gazebo Classic, or use **native sensors** for Gazebo Sim
+- Enable the **`gz-sim-sensors-system`** world plugin required for URDF-spawned sensors
+- Bridge image topics **unidirectionally** from Gazebo to ROS 2
 - View camera images in **RViz2**
 - **Subscribe to images** in Python using cv_bridge
 - Other sensor types: **LiDAR** and **IMU**

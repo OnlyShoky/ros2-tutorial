@@ -46,7 +46,7 @@
 
   <!-- Gazebo Plugin for ros2_control -->
   <gazebo>
-    <plugin filename="gz_ros2_control-system" name="gz_ros2_control">
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
       <parameters>$(find simple_arm_description)/config/arm_controllers.yaml</parameters>
     </plugin>
   </gazebo>
