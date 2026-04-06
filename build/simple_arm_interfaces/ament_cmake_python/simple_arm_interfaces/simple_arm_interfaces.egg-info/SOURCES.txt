@@ -4,3 +4,7 @@ simple_arm_interfaces.egg-info/PKG-INFO
 simple_arm_interfaces.egg-info/SOURCES.txt
 simple_arm_interfaces.egg-info/dependency_links.txt
 simple_arm_interfaces.egg-info/top_level.txt
+simple_arm_interfaces/action/__init__.py
+simple_arm_interfaces/action/_move_arm.py
+simple_arm_interfaces/srv/__init__.py
+simple_arm_interfaces/srv/_gripper_control.py

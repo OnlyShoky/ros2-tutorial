@@ -30,6 +30,7 @@
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/urdf/simple_arm_gazebo.urdf.xacro
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/launch/display.launch.py
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/launch/gazebo.launch.py
+/home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/rviz/arm.rviz
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/config/arm_controllers.yaml
 /home/shoky/ros2_ws/install/simple_arm_description/share/simple_arm_description/worlds/simple_world.sdf
 /home/shoky/ros2_ws/install/simple_arm_description/share/ament_index/resource_index/package_run_dependencies/simple_arm_description
