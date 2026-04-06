@@ -39,11 +39,8 @@ A **workspace** is a directory where you develop, build, and run your ROS 2 code
 Before creating a workspace, ensure you have ROS 2 Jazzy installed and sourced:
 
 ```bash
-# Source ROS 2 Jazzy
-source /opt/ros/jazzy/setup.bash
-
 # Verify installation
-ros2 --version
+ros2
 ```
 
 Install the colcon build tool and other development dependencies:

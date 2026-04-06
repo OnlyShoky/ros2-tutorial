@@ -22,19 +22,16 @@ Open **three terminals** and start TurtleSim:
 
 **Terminal 1 - Start the simulation:**
 ```bash
-source /opt/ros/jazzy/setup.bash
 ros2 run turtlesim turtlesim_node
 ```
 
 **Terminal 2 - Start keyboard control:**
 ```bash
-source /opt/ros/jazzy/setup.bash
 ros2 run turtlesim turtle_teleop_key
 ```
 
 **Terminal 3 - Your CLI exploration terminal:**
 ```bash
-source /opt/ros/jazzy/setup.bash
 # Use this terminal for all the commands below!
 ```
 
@@ -268,7 +265,7 @@ ros2 service call /clear std_srvs/srv/Empty
 
 # Change pen color (RGB values 0-255, width in pixels)
 ros2 service call /turtle1/set_pen turtlesim/srv/SetPen \
-  "{r: 255, g: 0, b: 0, width: 5, off: 0}"
+"{r: 255, g: 0, b: 0, width: 5, 'off': false}"
 ```
 
 > 🎨 **Try it:** Change the pen color, then move the turtle to see a colored trail!
